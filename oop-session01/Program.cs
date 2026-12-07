@@ -135,6 +135,12 @@ namespace oop_session01
             Shipment shipment2 = new Shipment("23457b","computer",139.5,45,deliveryAddress1);
             Console.WriteLine( shipment2.weight);
             Console.WriteLine(shipment2.Destination);
+            shipment2.PrintShipment
+                ();
+            shipment2.UpdateDeliveryFee
+                (80);
+            shipment2.PrintShipment
+                ();
             #endregion
             #region question5
             //            5.Create a DeliveryCenter struct
