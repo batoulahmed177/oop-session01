@@ -161,7 +161,20 @@ namespace oop_session01
             //● Returns false if the delivery center is ful1
             DeliveryCenter deli = new DeliveryCenter();
             Shipment s = deli[2];
-#endregion
+            #endregion
+            #region question6
+            //            6.In Main, build a Console Application that does the following:
+            //a) a.Create a DeliveryCenter.
+            //b) b.Read data for three shipments from the user.
+            //c) c.Create each Shipment and add it to the DeliveryCenter.
+            //d) d.Print the three shipments using the integer indexer.
+            //e) e.Ask the user to enter a tracking code.
+            //f) f.Search for the shipment using the string indexer.
+            //g) g.Print the shipment if found; otherwise print:Shipment not found.
+            //h) Demonstrate the DeliveryAddress struct copy behavior
+            DeliveryCenter dc = new DeliveryCenter();
 
-        }
+            #endregion
+
+    }
     } }
