@@ -4,6 +4,7 @@ using System.ComponentModel.DataAnnotations;
 using System.Diagnostics;
 using System.Diagnostics.Metrics;
 using System.Net;
+using System.Reflection.PortableExecutable;
 using System.Runtime.InteropServices;
 using System.Threading.Channels;
 using static System.Net.Mime.MediaTypeNames;
@@ -135,6 +136,26 @@ namespace oop_session01
             Console.WriteLine( shipment2.weight);
             Console.WriteLine(shipment2.Destination);
             #endregion
+            #region question5
+            //            5.Create a DeliveryCenter struct
+            //Note : For this assignment, implement DeliveryCenter as a struct. In the next assignment, after
+            //learning Classes and Inheritance, you will refactor it into a class.
+            //The DeliveryCenter struct should store up to 10 shipments using a private Shipment[] array.
+            //Add an integer indexer:
+            //● Returns the shipment at the given position.
+            //● Allows replacing a shipment.
+            //● If the index is invalid, the getter returns default.
+            //● If the index is invalid while setting, do nothing.
+            //Add a string indexer:
+            //● Returns the first shipment with the matching tracking code.
+            //● Returns default if no matching shipment is found.
+            //Add Method named AddShipment:
+            //● Adds the shipment to the first available position.
+            //● Returns true if the shipment was added successfully.
+            //● Returns false if the delivery center is ful1
+            DeliveryCenter deli = new DeliveryCenter();
+            Shipment s = deli[2];
+#endregion
 
         }
     } }
