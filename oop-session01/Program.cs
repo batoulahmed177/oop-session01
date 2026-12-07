@@ -1,5 +1,8 @@
 ﻿using Microsoft.VisualBasic;
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 using System.Diagnostics;
+using System.Diagnostics.Metrics;
 using System.Net;
 using System.Runtime.InteropServices;
 using System.Threading.Channels;
@@ -76,6 +79,44 @@ namespace oop_session01
             deliveryAddress2.Street = "le beau";
             deliveryAddress1.GetFullAddress();
             deliveryAddress2.GetFullAddress();
+
+
+
+            #endregion
+            #region question3
+            //            2.Ceate a Shipment struct
+            //The struct should contain the following private fields:
+            //● TrackingCode
+            //● Description
+            //● Weight
+            //● DeliveryFee
+            //It should also contain a public property:
+            //● Destination(DeliveryAddress)
+            //Apply proper encapsulation using public properties with the following validation rules:
+            //● TrackingCode cannot be null, empty, or whitespace.
+            //● Description cannot be null, empty, or whitespace.
+            //● Weight must be greater than 0.
+            //● DeliveryFee must be greater than 0.
+            //● If an invalid value is assigned, keep the previous valid value.
+            //Add the following properties:
+            //● TrackingCode: read-only from outside the struct.
+            //● Description: read/write property with validation.
+            //● Weight: read/write property with validation.
+            //● DeliveryFee: public getter and private setter.
+            //● Destination: public read/write property.
+            //● EstimatedCost: a calculated property that returns: DeliveryFee + (Weight × 5)
+            //The EstimatedCost value must be calculated when requested and must not be stored in a separate field
+            Shipment shipment = new Shipment()
+            {
+                weight = 100.4,
+                description = "laptop",
+
+            };
+            shipment.Destination = deliveryAddress1;
+          Console.WriteLine(shipment.Destination);
+            shipment.description="laptop";
+
+            Console.WriteLine(  shipment.EstimatedCost);
 
 
 
