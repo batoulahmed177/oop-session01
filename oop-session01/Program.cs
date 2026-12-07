@@ -121,6 +121,20 @@ namespace oop_session01
 
 
             #endregion
+            #region question4
+            //            2.Add constructor overloading to Shipment:
+            //• The first constructor receives only trackingCode.
+            //• The first constructor uses default values: Description = "Unknown", Weight = 1, DeliveryFee = 50, and a
+            //default destination.
+            //• The second constructor receives trackingCode, description, weight, deliveryFee, and destination.
+            //• Each constructor must initialize the object with valid data.
+            //3.Add the following methods to Shipment:
+            //• UpdateDeliveryFee(decimal newFee): updates the fee only when newFee is greater than 0.
+            //• PrintShipment(): prints all shipment information, including the estimated cost.
+            Shipment shipment2 = new Shipment("23457b","computer",139.5,45,deliveryAddress1);
+            Console.WriteLine( shipment2.weight);
+            Console.WriteLine(shipment2.Destination);
+            #endregion
 
         }
     } }

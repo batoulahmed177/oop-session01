@@ -14,7 +14,34 @@ namespace oop_session01
         private string Description;
         private double Weight;
         private decimal DeliveryFee;
+        public Shipment()
+        {
+            TrackingCode = trackingCode;
+            Weight = 1;
+            DeliveryFee = 50;
+            Description = "Unknown";
+            Destination=default;
+        }
+        public Shipment(string trackingCode)
+        {
+            TrackingCode = trackingCode;
+        }
+        public Shipment(string trackingCode,string description,double weight, decimal deliveryFee ,DeliveryAddress destination)
+        {
+            TrackingCode = trackingCode;
+            Description = description;
+            Weight = weight;
+            DeliveryFee = deliveryFee;
+            Destination = destination;
+        }
+       
+        
+        //3.Add the following methods to Shipment:
+        //• UpdateDeliveryFee(decimal newFee): updates the fee only when newFee is greater than 0.
+        //• PrintShipment(): prints all shipment information, including the estimated cost.
         public DeliveryAddress Destination { get; set; }
+
+        
         
 
         public string trackingCode
