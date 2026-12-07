@@ -1,4 +1,10 @@
-﻿using System.Runtime.InteropServices;
+﻿using Microsoft.VisualBasic;
+using System.Diagnostics;
+using System.Net;
+using System.Runtime.InteropServices;
+using System.Threading.Channels;
+using static System.Net.Mime.MediaTypeNames;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace oop_session01
 {
@@ -44,10 +50,36 @@ namespace oop_session01
             //sol1:
             //any one can access easily to data there is no encapsulation it isn't private   1
             //the struct it self is public i can access anywhere not just inside the same project 2
-//no validation
-//sol2 private fields there is no one can access the fields outside the class they can access it through properities
-//and through public properties i can validate the values
+            //no validation
+            //sol2 private fields there is no one can access the fields outside the class they can access it through properities
+            //and through public properties i can validate the values
 
             #endregion
+            #region question3
+            //            User Story: You are building a simple Smart Delivery Management System for a delivery company.The system
+            //man - ages shipment data, delivery addresses, prices, and shipment searching.Build it as a Console Application that
+            //reads data from the user and prints shipment information.
+            //What you need to build :
+            //1.Create a DeliveryAddress struct with :
+            //• City of type string.
+            //• Street of type string.
+            //• BuildingNumber of type int.
+            //• A constructor that initializes all fields.
+            //• A GetFullAddress() method that returns the complete address as one string.
+            //Create one DeliveryAddress value, copy it into a second variable, modify the copy, and print both values to prove that
+            //the original didnot change.
+            DeliveryAddress deliveryAddress1 = new DeliveryAddress("cairo ", "masr elgdida", 155);
+            deliveryAddress1.GetFullAddress();
+            DeliveryAddress deliveryAddress2 =deliveryAddress1;
+            deliveryAddress2.BuildingNumber = 22;
+            deliveryAddress2.City = "paris";
+            deliveryAddress2.Street = "le beau";
+            deliveryAddress1.GetFullAddress();
+            deliveryAddress2.GetFullAddress();
+
+
+
+            #endregion
+
         }
     } }
